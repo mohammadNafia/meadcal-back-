@@ -80,9 +80,3 @@ ollama pull llama3
 - Don’t put extra spaces or empty lines before the closing backticks.  
 - Separate sections with `---` to keep things clean and readable.  
 
----
-
-If you want, I can **rewrite the entire README.md** for MedicHub using this same formatting style so **all code blocks (terminal, API commands, JSON responses) are perfectly highlighted** for GitHub.  
-
-Do you want me to do that next?
-```
